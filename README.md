@@ -1,7 +1,7 @@
 # Galaxy-Classifier
 # Classifying Galaxy Shapes with Deep Learning
 
-A class project for [Course Name] by [Your Name].
+A class project for Comp 255 AI?ML by Connor Lloyd.
 
 This project fine-tunes a **ResNet50** (pretrained on ImageNet) to classify galaxy images into 10 shape categories, such as spiral, merging, and edge-on, using PyTorch in a Jupyter notebook.
 
@@ -37,7 +37,6 @@ The full per-class report, training curves, confusion matrix, and examples of mi
 | File | Purpose |
 |---|---|
 | `notebook.ipynb` | Full project: data, training, evaluation, and conclusions |
-| `demo.ipynb` | Lightweight notebook that loads saved weights for live testing (no training) |
 | `requirements.txt` | Python dependencies |
 
 The trained weights (`galaxy_resnet50.pth`, about 100 MB) are not stored in this repo. Running `notebook.ipynb` creates them.
@@ -59,7 +58,6 @@ Then open the notebook in VS Code or Jupyter and select the `.venv` environment 
 ## How to run
 
 - **Train and evaluate:** run `notebook.ipynb` from top to bottom. The first run downloads about 2.5 GB of data, which is cached afterward. After training, save the weights with `torch.save(model.state_dict(), "galaxy_resnet50.pth")`.
-- **Live demo:** put `galaxy_resnet50.pth` next to `demo.ipynb` and run it. It only downloads the test images.
 
 ## Credits and acknowledgments
 
